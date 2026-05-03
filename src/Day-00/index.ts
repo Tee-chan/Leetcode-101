@@ -1,6 +1,8 @@
+
+// Two Sum: Given an array of integers, return indices of the two numbers such that they add up to a specific target. You may assume that each input would have exactly one solution, and you may not use the same element twice.
 // 2D-array(an array of an array)
 
-// O(n^2): time complexity, O(1): space complexity
+// Nested loop - Brute force: O(n^2) time complexity, O(1) space complexity
 // var twoSum = function(nums, target) {
 //     for (let i = 0; i < nums.length; i++) {
 //         for (let j = i + 1; j < nums.length; j++) {
@@ -12,7 +14,7 @@
 //     }
 // };
 
-// O(n log n): time complexity, O(n): space complexity
+// TwoPointer pattern: O(n log n) time complexity, O(n) space complexity
 // var twoSum = function(nums, target) {
 // const arr = []
 
@@ -38,7 +40,6 @@
 //     return [];
 // };
 
-// O(n log n): time complexity, O(n): space complexity
 var twoSum = function (nums: number[], target: number): number[] {
     let arr: number[][] = []
 

@@ -1,4 +1,5 @@
-// Time complexity: O(n^2)
+//Frequency Counter pattern
+// Nested loop - Brute force: O(n^2) time complexity, O(1) space complexity
 
 
 
