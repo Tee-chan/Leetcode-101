@@ -8,10 +8,12 @@
 
 // Uses hashmap with time and space complexity: O(n)
 function same(arr1: number[], arr2: number[]): boolean {
-    console.log("lengths", arr1.length, arr2.length)
+    // console.log("lengths", arr1.length, arr2.length)
+    
     // check if both arrays are of the same length, else cut the program
     if (arr1.length !== arr2.length) return false;
-    console.log("length check passed")
+    // console.log("length check passed")
+
     // lets count frequencies of these numbers 
     // first, Build 'key: value' pair order to store frequency(how many times each value appears)
     let counter_for_arr1: Record<number, number> = {}
